@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kursga yozilish - Bilim o'quv markazi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Sayt tepasi -->
+    <header>
+        <div class="container">
+            <h1 class="logo">Bilim o'quv markazi</h1>
+            <nav>
+                <a href="index.html">Bosh sahifa</a>
+                <a href="index.html#kurslar">Kurslar</a>
+                <a href="index.html#afzallik">Afzalliklar</a>
+                <a href="index.html#aloqa">Aloqa</a>
+                <a href="yozilish.html" class="nav-tugma">Kursga yozilish</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Kursga yozilish formasi -->
+    <main class="container">
+        <div class="forma-quti">
+            <h2>Kursga yozilish</h2>
+            <p>Ma'lumotlarni to'ldiring, menejerimiz siz bilan tez orada bog'lanadi.</p>
+
+            <form action="#" method="post">
+
+                <label for="ism">Ism va familiyangiz</label>
+                <input type="text" id="ism" name="ism" placeholder="Masalan: Aziza Karimova" required>
+
+                <label for="yosh">Yoshingiz</label>
+                <input type="number" id="yosh" name="yosh" min="5" max="80" placeholder="Masalan: 16" required>
+
+                <label for="telefon">Telefon raqamingiz</label>
+                <input type="tel" id="telefon" name="telefon" placeholder="+998 90 123 45 67" required>
+
+                <label for="email">Email (ixtiyoriy)</label>
+                <input type="email" id="email" name="email" placeholder="misol@gmail.com">
+
+                <label for="kurs">Kursni tanlang</label>
+                <select id="kurs" name="kurs">
+                    <option>Ingliz tili</option>
+                    <option>Matematika</option>
+                    <option>Dasturlash</option>
+                    <option>Rus tili</option>
+                </select>
+
+                <label for="daraja">Bilim darajangiz</label>
+                <select id="daraja" name="daraja">
+                    <option>Boshlang'ich</option>
+                    <option>O'rta</option>
+                    <option>Yuqori</option>
+                </select>
+
+                <label>Qulay dars vaqti</label>
+                <div class="radio-guruh">
+                    <label><input type="radio" name="vaqt" value="ertalab" checked> Ertalab</label>
+                    <label><input type="radio" name="vaqt" value="tushdan-keyin"> Tushdan keyin</label>
+                    <label><input type="radio" name="vaqt" value="kechqurun"> Kechqurun</label>
+                </div>
+
+                <label for="izoh">Qo'shimcha izoh</label>
+                <textarea id="izoh" name="izoh" rows="4" placeholder="Savol yoki istaklaringizni yozing..."></textarea>
+
+                <label class="rozilik">
+                    <input type="checkbox" name="rozilik" required>
+                    Ma'lumotlarimni qayta ishlashga roziman
+                </label>
+
+                <button type="submit" class="tugma">Yozilish</button>
+
+            </form>
+        </div>
+    </main>
+
+    <!-- Sayt oxiri -->
+    <footer>
+        <p>&copy; 2026 Bilim o'quv markazi. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+</body>
+</html>
